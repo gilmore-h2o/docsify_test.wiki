@@ -1,0 +1,1 @@
+This page summarizes features of the Explore tab and main screen of GRIME2.
