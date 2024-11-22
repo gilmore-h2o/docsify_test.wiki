@@ -1,0 +1,1 @@
+This page summarizes features of the Calibrate tab and calibration tasks in GRIME2.
